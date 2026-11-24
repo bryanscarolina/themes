@@ -4,6 +4,24 @@ Below are screenshots from Drafts. They are generated via the Frames shortcut in
 
 > **NOTE:** The `BR` prefix is simply so I don’t accidentally label a theme as custom when it’s not.
 
+#### Drafts Directory Links  
+  
+##### Light Themes  
+  
+[BR Abaddon](https://directory.getdrafts.com/t/2Sx)  
+[BR Atlas](https://directory.getdrafts.com/t/1ou)  
+[BR Fainweald](https://directory.getdrafts.com/t/278)  
+[BR Starfield](https://directory.getdrafts.com/t/2VD)  
+  
+##### Dark Themes  
+  
+[BR Mammon](https://directory.getdrafts.com/t/279)  
+[BR Code Blue](https://directory.getdrafts.com/t/1kP)  
+[BR Plain](https://directory.getdrafts.com/t/1kQ)  
+[BR Tiger Style](https://directory.getdrafts.com/t/2E0)  
+[BR Dracula](https://directory.getdrafts.com/t/2Yy)  
+[BR Maelle](https://directory.getdrafts.com/t/26W)
+
 ### BR Amycus
 
 ![](https://github.com/bryanscarolina/themes/assets/42221030/de647b89-0e5e-4685-93f9-71315d53be25)

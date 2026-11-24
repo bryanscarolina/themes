@@ -20,7 +20,7 @@ They include the following…
 - [Code Edit](https://www.codeedit.app/)
 
 **Miscellaneous**
-- [Alfred 5](https://www.alfredapp.com/)
+- [Alfred 6](https://www.alfredapp.com/)
 - [CARROT Weather](https://www.meetcarrot.com/weather/)
 - [Narwhal 2 for Reddit](https://narwhal.app/)
 

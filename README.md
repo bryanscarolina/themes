@@ -7,17 +7,18 @@ They include the following…
 **Markdown Apps**
 - [Drafts](https://getdrafts.com/)
 - [iA Writer](https://ia.net/writer)
+- [Obsidian](https://obsidian.md)
 - [Typora](https://typora.io)
 - [Ulysses](https://ulysses.app/)
-- [Obsidian](https://obsidian.md)
 
 **Code Editing Apps**
-- [CodeRunner](https://coderunnerapp.com)
-- [VS Code](https://code.visualstudio.com)
-- [Textastic](https://www.textasticapp.com)
-- [Working Copy](https://workingcopy.app/)
-- [Snippets Lab](https://www.renfei.org/snippets-lab/)
 - [Code Edit](https://www.codeedit.app/)
+- [CodeRunner](https://coderunnerapp.com)
+- [Runestone](https://runestone.app/)
+- [Snippets Lab](https://www.renfei.org/snippets-lab/)
+- [Textastic](https://www.textasticapp.com)
+- [VS Code](https://code.visualstudio.com)
+- [Working Copy](https://workingcopy.app/)
 
 **Miscellaneous**
 - [Alfred 6](https://www.alfredapp.com/)
@@ -32,4 +33,5 @@ Below is a set of useful utilities to help make your own themes.
 + [VS Code Theme Builder](https://themes.vscode.one/)
 + ~~[tmTheme Editor](https://tmtheme-editor.herokuapp.com/#!/editor/theme/Monokai)~~
 
-> **NOTE:** ~~The tmTheme Editor should work for both Textastic and CodeRunner.~~ Unfortunately, tmThemeEditor is no longer available :(
+> **NOTE:** ~~The tmTheme Editor should work for both Textastic and CodeRunner.~~  
+> Unfortunately, tmThemeEditor is no longer available :(
